@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:8081/api/image
+method: POST
+body:
+  type: formdata
+  content:
+    - type: file
+      key: image
+      src:
+        - /home/kali/Pictures/Screenshots/Screenshot From 2026-04-20 05-37-46.png
+      description: ""
+      disabled: false
+order: 1789334725056

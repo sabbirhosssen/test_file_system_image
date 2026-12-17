@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:8080/api/auth/register
+method: POST
+body:
+  type: json
+  content: '{"email":"owner@test.com","password":"password123","fullName":"Owner"}'
+order: 1796756468146
